@@ -16,7 +16,7 @@ export const education = [
     school: 'Thapar Institute of Engineering and Technology',
     degree: 'B.E. Computer Engineering',
     score: 'CGPA: 9.46/10',
-    duration: 'Aug 2024 – Present',
+    duration: 'August 2024 – Present',
     location: 'Patiala, Punjab',
   },
   {
@@ -43,7 +43,6 @@ export const skills = {
     'Scikit-learn',
     'Pandas',
     'NumPy',
-    'TensorFlow',
     'Matplotlib',
     'Seaborn',
     'NLTK',

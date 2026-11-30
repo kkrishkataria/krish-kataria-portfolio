@@ -63,7 +63,7 @@ const COMMANDS = {
     response: `Name: ${personalInfo.name}\nRole: ${personalInfo.title}\nEmail: ${personalInfo.email}`,
   },
   skills: {
-    response: 'Languages: C, C++, Java, Python, JavaScript, SQL, R\nFrontend: React.js, HTML, CSS, Tailwind CSS\nBackend & Database: Node.js, Express.js, MongoDB, Mongoose\nMachine Learning & NLP: Scikit-learn, Pandas, NumPy, TensorFlow, Matplotlib, Seaborn, NLTK\nCore CS: DSA, OOP, DBMS, OS, Computer Networks\nDeveloper Tools: Git, GitHub, VS Code, AWS, Postman, Docker, Jupyter Notebook, Google Colab\nConcepts: REST APIs, CRUD, Data Preprocessing, EDA, State Management',
+    response: 'Languages: C, C++, Java, Python, JavaScript, SQL, R\nFrontend: React.js, HTML, CSS, Tailwind CSS\nBackend & Database: Node.js, Express.js, MongoDB, Mongoose\nMachine Learning & NLP: Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, NLTK\nCore CS: Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks\nDeveloper Tools: Git, GitHub, VS Code, AWS, Postman, Docker, Jupyter Notebook, Google Colab\nConcepts: REST APIs, CRUD, Data Preprocessing, EDA, State Management',
     action: () => scrollToSection(null, '#skills'),
   },
   projects: {

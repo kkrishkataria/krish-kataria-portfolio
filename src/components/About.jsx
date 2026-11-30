@@ -104,10 +104,10 @@ export default function About() {
           >
             <p className="body-text mb-10 max-w-3xl sm:mb-12">
               I&apos;m a Computer Engineering student at Thapar Institute
-              of Engineering and Technology, driven by competitive programming and
-              hands-on full-stack development. I love breaking down complex problems
-              through data structures and algorithms, then bringing solutions to life
-              with clean, responsive web applications.
+              of Engineering and Technology (CGPA: 9.46/10) and a Bharti Airtel Scholar 2024.
+              Driven by competitive programming with 500+ LeetCode problems solved,
+              hands-on full-stack development, and machine learning, I love breaking down complex
+              problems and bringing high-impact solutions to life.
             </p>
 
             <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4 md:gap-6">
