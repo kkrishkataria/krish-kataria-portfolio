@@ -81,7 +81,7 @@ export const projects = [
       'React.js',
     ],
     description:
-      'Developed an end-to-end AI-powered healthcare fraud detection system using an optimized XGBoost classifier, analyzing Medicare billing patterns across 5,410 healthcare providers. Performed feature engineering on 32 model features (17 direct inputs, 12 derived features, 3 missing-value indicators) incorporating financial ratios and utilization metrics. Integrated TreeSHAP Explainable AI (XAI) to quantify individual feature contributions with interactive SHAP waterfall charts. Built a FastAPI backend with 8 REST API endpoints and a React.js dashboard with a precision-recall optimized 22.8% review threshold.',
+      'AI-powered healthcare fraud detection platform using an optimized XGBoost classifier across 5,410 Medicare providers. Features 32 engineered features, TreeSHAP Explainable AI with interactive waterfall charts, and a FastAPI backend with a 22.8% review threshold.',
     github: 'https://github.com/kkrishkataria/Healthcare-Fraud-Detection',
     demo: 'https://healthcare-fraud-detection-beryl.vercel.app',
     image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=400&fit=crop',
@@ -99,7 +99,7 @@ export const projects = [
       'ImageKit',
     ],
     description:
-      'Engineered a full-stack MERN car rental platform supporting 2 user roles (customers and owners) with vehicle discovery, rental booking, and fleet management workflows. Implemented 9-criteria vehicle search and filtering across brand, model, location, availability dates, and specifications with multi-criteria sorting. Developed 15 RESTful API endpoints across 3 backend modules with JWT authentication, bcrypt password hashing, and 3 Mongoose schemas. Implemented 3-state booking lifecycle, date-range availability validation, dynamic pricing, and owner dashboards with ImageKit CDN WebP compression.',
+      'Full-stack MERN vehicle booking platform with 9-criteria filtering, 15 RESTful endpoints, and JWT authentication. Features dual user roles (customers and owners), 3-state booking lifecycles, and ImageKit CDN for WebP compression.',
     github: 'https://github.com/kkrishkataria',
     demo: 'https://healthcare-fraud-detection-beryl.vercel.app',
     image: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800&h=400&fit=crop',

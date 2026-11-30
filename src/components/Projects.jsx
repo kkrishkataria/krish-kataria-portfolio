@@ -86,7 +86,7 @@ function ProjectCard({ project, index }) {
         </span>
       </div>
 
-      <p className="body-text mb-4 flex-1 sm:mb-5">
+      <p className="body-text mb-4 flex-1 sm:mb-5 line-clamp-3">
         {project.description}
       </p>
 
