@@ -4,7 +4,7 @@ export const personalInfo = {
   tagline:
     'Computer Engineering student at Thapar Institute of Engineering and Technology',
   email: 'kkrishkataria@gmail.com',
-  phone: '8847355881',
+  phone: '+91 8847355881',
   github: 'https://github.com/kkrishkataria',
   linkedin: 'https://linkedin.com/in/kkrishkataria',
   leetcode: 'https://leetcode.com/u/kkrishkataria/',
@@ -52,7 +52,7 @@ export const skills = {
     'Data Structures & Algorithms',
     'OOP',
     'DBMS',
-    'OS',
+    'Operating Systems',
     'Computer Networks',
   ],
   developerTools: [
@@ -70,14 +70,39 @@ export const skills = {
 
 export const projects = [
   {
-    title: 'Verity Health — Provider Risk Analytics',
-    date: 'Oct 2026',
-    tech: ['Python', 'Scikit-learn', 'Pandas', 'React.js'],
+    title: 'Verity Health – Healthcare Fraud Detection & Explainable AI',
+    date: 'Oct. 2026',
+    tech: [
+      'Python',
+      'XGBoost',
+      'Scikit-learn',
+      'TreeSHAP',
+      'FastAPI',
+      'React.js',
+    ],
     description:
-      'Healthcare provider fraud detection and risk analytics platform. Analyzed Medicare data covering 5,410 providers, 40,474 inpatient claims, and 517,737 outpatient claims; built provider-level features and an interactive dashboard for risk review.',
+      'Developed an end-to-end AI-powered healthcare fraud detection system using an optimized XGBoost classifier, analyzing Medicare billing patterns across 5,410 healthcare providers. Performed feature engineering on 32 model features (17 direct inputs, 12 derived features, 3 missing-value indicators) incorporating financial ratios and utilization metrics. Integrated TreeSHAP Explainable AI (XAI) to quantify individual feature contributions with interactive SHAP waterfall charts. Built a FastAPI backend with 8 REST API endpoints and a React.js dashboard with a precision-recall optimized 22.8% review threshold.',
     github: 'https://github.com/kkrishkataria/Healthcare-Fraud-Detection',
     demo: 'https://healthcare-fraud-detection-beryl.vercel.app',
     image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=400&fit=crop',
+  },
+  {
+    title: 'CarRental – Full-Stack Vehicle Booking Platform',
+    date: 'Nov. 2026',
+    tech: [
+      'MongoDB',
+      'Express.js',
+      'React.js',
+      'Node.js',
+      'JWT',
+      'Tailwind CSS',
+      'ImageKit',
+    ],
+    description:
+      'Engineered a full-stack MERN car rental platform supporting 2 user roles (customers and owners) with vehicle discovery, rental booking, and fleet management workflows. Implemented 9-criteria vehicle search and filtering across brand, model, location, availability dates, and specifications with multi-criteria sorting. Developed 15 RESTful API endpoints across 3 backend modules with JWT authentication, bcrypt password hashing, and 3 Mongoose schemas. Implemented 3-state booking lifecycle, date-range availability validation, dynamic pricing, and owner dashboards with ImageKit CDN WebP compression.',
+    github: 'https://github.com/kkrishkataria',
+    demo: 'https://healthcare-fraud-detection-beryl.vercel.app',
+    image: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800&h=400&fit=crop',
   },
   {
     title: 'Malaria Cell Classification',
@@ -100,18 +125,18 @@ export const projects = [
 ]
 
 export const achievements = [
-  'Selected as Bharti Airtel Scholar 2024 — Top 250 nationwide out of 1,00,000+ applicants, 100% merit scholarship + laptop',
-  'College Merit Scholarship for maintaining a CGPA of 9.46/10 in the 1st and 2nd year of Computer Engineering',
-  'Solved 700+ Data Structures & Algorithms problems on LeetCode across 20+ topics, including Graphs, Dynamic Programming, Trees, Binary Search, Greedy, and Sliding Window',
+  'Selected as a Bharti Airtel Scholar 2024, recognized among the Top 250 students nationwide from 1,00,000+ applicants, receiving a 100% merit scholarship and a laptop.',
+  'Awarded the College Merit Scholarship for maintaining a CGPA of 9.46/10, ranking among the top-performing students in the 1st and 2nd year of B.E. Computer Engineering.',
+  'Solved 500+ Data Structures & Algorithms problems on LeetCode, covering 20+ algorithmic topics including Graphs, Dynamic Programming, Trees, Binary Search, Greedy, and Sliding Window.',
 ]
 
 export const positions = [
   {
     role: 'Volunteer Educator',
-    org: 'Pratigya Abhiyan, TIET (NGO)',
-    duration: 'Sept 2024 – Present',
+    org: 'Pratigya Abhiyan, TIET (NGO, estd. 2005)',
+    duration: 'September 2024 – Present',
     location: 'Patiala, Punjab',
     description:
-      'Conducted interactive Science and Math sessions for underprivileged children, mentoring 30+ students to improve test performance.',
+      'Conducted interactive learning sessions for underprivileged children, focusing on Science and Math. Mentored 30+ students in Science and Math, helping them improve test performance.',
   },
 ]
