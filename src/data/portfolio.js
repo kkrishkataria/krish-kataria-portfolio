@@ -69,6 +69,27 @@ export const skills = {
 
 export const projects = [
   {
+    title: 'Resourcify – Campus Resource Booking',
+    tech: ['React.js', 'Node.js', 'Express.js', 'AWS Lambda', 'DynamoDB'],
+    description:
+      'Campus resource booking platform with automated facility allocation, booking conflict prevention, check-ins, and usage analytics. Built with a serverless AWS backend.',
+    github: 'https://github.com/kkrishkataria/Resourcify',
+  },
+  {
+    title: 'Skill-Verse – Student Skill Exchange',
+    tech: ['Java', 'Spring Boot', 'React.js', 'TypeScript', 'MongoDB'],
+    description:
+      'Peer-to-peer skill exchange platform that matches students by what they want to learn and teach, with connection requests, messaging, reviews, and badges.',
+    github: 'https://github.com/kkrishkataria/skill-verse',
+  },
+  {
+    title: 'ResuMatch – Resume & Job-Fit Screener',
+    tech: ['React.js', 'Node.js', 'Python', 'FastAPI', 'MongoDB', 'Docker'],
+    description:
+      'Resume screening application that compares a resume with a job description to surface matched and missing skills, with an independent NLP service and scan history.',
+    github: 'https://github.com/kkrishkataria/ResuMatch',
+  },
+  {
     title: 'Verity Health – Healthcare Fraud Detection & Explainable AI',
     tech: [
       'Python',
@@ -97,8 +118,7 @@ export const projects = [
     ],
     description:
       'Full-stack MERN vehicle booking platform with 9-criteria filtering, 15 RESTful endpoints, and JWT authentication. Features dual user roles (customers and owners), 3-state booking lifecycles, and ImageKit CDN for WebP compression.',
-    github: 'https://github.com/kkrishkataria',
-    demo: 'https://healthcare-fraud-detection-beryl.vercel.app',
+    github: 'https://github.com/kkrishkataria/Car-Rental',
     image: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800&h=400&fit=crop',
   },
   {
