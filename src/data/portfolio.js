@@ -70,7 +70,6 @@ export const skills = {
 export const projects = [
   {
     title: 'Verity Health – Healthcare Fraud Detection & Explainable AI',
-    date: 'Oct. 2026',
     tech: [
       'Python',
       'XGBoost',
@@ -87,7 +86,6 @@ export const projects = [
   },
   {
     title: 'CarRental – Full-Stack Vehicle Booking Platform',
-    date: 'Nov. 2026',
     tech: [
       'MongoDB',
       'Express.js',
@@ -104,17 +102,15 @@ export const projects = [
     image: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800&h=400&fit=crop',
   },
   {
-    title: 'Malaria Cell Classification',
-    date: 'June 2026',
-    tech: ['Python', 'TensorFlow', 'Scikit-learn', 'NumPy', 'Pandas'],
+    title: 'MalariaVision – Malaria Cell Classification',
+    tech: ['Python', 'TensorFlow', 'Keras', 'FastAPI', 'React.js'],
     description:
-      'Five-member team project using a CNN to classify infected blood cells. Prepared 27,558 microscopic images with resizing and augmentation, and evaluated the model at 96% accuracy, 95.98% recall, 94.61% precision, and 0.99 ROC-AUC.',
+      'TensorFlow/Keras CNN that classifies 27,560 microscopic blood-cell images. Includes a FastAPI inference service with image validation and confidence scores, plus a React dashboard for presenting predictions.',
     github: 'https://github.com/kkrishkataria/Malaria-Cell-prediction',
     image: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800&h=400&fit=crop',
   },
   {
     title: 'FinanceScan',
-    date: '2026',
     tech: ['Next.js', 'Clerk', 'Supabase', 'Gemini API'],
     description:
       'Financial application built with Next.js, Clerk, and Supabase, with a Gemini API fallback integrated into the project.',

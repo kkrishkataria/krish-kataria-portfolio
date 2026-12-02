@@ -77,13 +77,10 @@ function ProjectCard({ project, index }) {
         )}
       </div>
 
-      <div className="mb-3 flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
+      <div className="mb-3">
         <h3 className="card-title transition-colors group-hover:text-accent">
           {project.title}
         </h3>
-        <span className="w-fit shrink-0 rounded-full border border-accent/20 bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
-          {project.date}
-        </span>
       </div>
 
       <p className="body-text mb-4 flex-1 sm:mb-5 line-clamp-3">
