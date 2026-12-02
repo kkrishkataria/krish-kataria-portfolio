@@ -66,7 +66,7 @@ function ProjectCard({ project, index }) {
         {project.image ? (
           <img
             src={project.image}
-            alt={`${project.title} screenshot`}
+            alt=""
             className="h-full w-full object-cover"
             loading="lazy"
           />

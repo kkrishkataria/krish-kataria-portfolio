@@ -74,6 +74,7 @@ export const projects = [
     description:
       'Campus resource booking platform with automated facility allocation, booking conflict prevention, check-ins, and usage analytics. Built with a serverless AWS backend.',
     github: 'https://github.com/kkrishkataria/Resourcify',
+    image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&h=400&fit=crop',
   },
   {
     title: 'Skill-Verse – Student Skill Exchange',
@@ -81,6 +82,7 @@ export const projects = [
     description:
       'Peer-to-peer skill exchange platform that matches students by what they want to learn and teach, with connection requests, messaging, reviews, and badges.',
     github: 'https://github.com/kkrishkataria/skill-verse',
+    image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=400&fit=crop',
   },
   {
     title: 'ResuMatch – Resume & Job-Fit Screener',
@@ -88,6 +90,7 @@ export const projects = [
     description:
       'Resume screening application that compares a resume with a job description to surface matched and missing skills, with an independent NLP service and scan history.',
     github: 'https://github.com/kkrishkataria/ResuMatch',
+    image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&h=400&fit=crop',
   },
   {
     title: 'Verity Health – Healthcare Fraud Detection & Explainable AI',
