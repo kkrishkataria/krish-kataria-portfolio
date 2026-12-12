@@ -4,7 +4,7 @@ import OrbitingTechIcons from './OrbitingTechIcons'
 import LeetCodeStats from './LeetCodeStats'
 
 const stats = [
-  { end: 500, suffix: '+', label: 'LeetCode Problems', decimals: 0 },
+  { end: 700, suffix: '+', label: 'LeetCode Problems', decimals: 0 },
   { end: 9.46, suffix: '/10', label: 'CGPA', decimals: 2 },
   { end: 7, suffix: '', label: 'Featured Projects', decimals: 0 },
 ]
@@ -105,7 +105,7 @@ export default function About() {
             <p className="body-text mb-10 max-w-3xl sm:mb-12">
               I&apos;m a Computer Engineering student at Thapar Institute
               of Engineering and Technology (CGPA: 9.46/10) and a Bharti Airtel Scholar 2024.
-              Driven by competitive programming with 500+ LeetCode problems solved,
+              Driven by competitive programming with 700+ LeetCode problems solved,
               hands-on full-stack development, and machine learning, I love breaking down complex
               problems and bringing high-impact solutions to life.
             </p>

@@ -145,7 +145,7 @@ export const projects = [
 export const achievements = [
   'Selected as a Bharti Airtel Scholar 2024, recognized among the Top 250 students nationwide from 1,00,000+ applicants, receiving a 100% merit scholarship and a laptop.',
   'Awarded the College Merit Scholarship for maintaining a CGPA of 9.46/10, ranking among the top-performing students in the 1st and 2nd year of B.E. Computer Engineering.',
-  'Solved 500+ Data Structures & Algorithms problems on LeetCode, covering 20+ algorithmic topics including Graphs, Dynamic Programming, Trees, Binary Search, Greedy, and Sliding Window.',
+  'Solved 700+ Data Structures & Algorithms problems on LeetCode, covering 20+ algorithmic topics including Graphs, Dynamic Programming, Trees, Binary Search, Greedy, and Sliding Window.',
 ]
 
 export const positions = [
